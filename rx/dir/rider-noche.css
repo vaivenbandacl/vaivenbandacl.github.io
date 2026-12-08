@@ -1,0 +1,49 @@
+/* direction: rider-noche - El rider hecho sitio: noche verde petróleo, oro mostaza y letras anchas que pesan como un afiche. */
+:root[data-rx="rider-noche"] {
+  --rx-font-display: "Archivo", "Erode", sans-serif;
+  --rx-font-body: "Lora", "Erode", serif;
+  --rx-type-scale: 1;
+  --rx-hover-label-opacity: 1;
+  --rx-hover-duration: 0.2s;
+  --rx-overlay-duration: 0.15s;
+}
+
+/* rider-noche: everything sits on the rider's petrol night; gold carries the display type.
+   Every decision is a --p-* knob (tweak panel, remix/panel.json); defaults live here. */
+:root[data-rx="rider-noche"] {
+  --p-bg: #071b1d; --p-gold: #b8922c; --p-ink: #ece5d1;
+  --p-stretch: 120%; --p-wm-weight: 900; --p-head-weight: 800; --p-label-weight: 700;
+  --p-gap: 32px; --p-grid-top: 205px; --p-frame-alpha: .55; --p-frame-offset: 6px;
+  --rx-paper: var(--p-bg); --rx-black: var(--p-bg); --rx-offwhite: var(--p-ink); --rx-white: var(--p-ink);
+  --rx-wordmark-color: var(--p-gold); --rx-wordmark-weight: var(--p-wm-weight); --rx-wordmark-stretch: var(--p-stretch);
+}
+/* the wordmark keeps the original's difference blend, so photos show through it while scrolling.
+   Its fill is bg + gold (#071b1d + #b8922c = #bfad49): over the petrol background the difference gives exactly the gold back. */
+:root[data-rx="rider-noche"] :is(.framer-y9u4id-container, .framer-1rx2314-container) { --rx-wordmark-color: #bfad49; }
+/* home page: ink flips to cream, the nav band matches the background */
+:root[data-rx="rider-noche"] .lv-home {
+  --rx-offwhite: var(--p-bg); --token-71ea1fec-64fc-46bb-9418-474c1537f3ae: var(--p-bg);
+  --rx-black: var(--p-ink); --token-be70a3c6-322f-41c4-bc72-5eeda9b2681a: var(--p-ink); --token-c342c3f0-82bb-4c3d-97d1-eedf581870a0: var(--p-ink);
+}
+:root[data-rx="rider-noche"] body { font-stretch: var(--p-stretch); }
+/* display labels: heavy and wide; long body copy stays in the serif */
+:root[data-rx="rider-noche"] [data-rx-headline] p { font-weight: var(--p-head-weight) !important; letter-spacing: -0.02em; color: var(--p-gold); --framer-text-color: var(--p-gold) !important; }
+:root[data-rx="rider-noche"] .lv-card p, :root[data-rx="rider-noche"] nav p { font-weight: var(--p-label-weight); }
+:root[data-rx="rider-noche"] .lv-card p + p, :root[data-rx="rider-noche"] .lv-card [style*="opacity:0.5"] p { color: var(--p-gold) !important; --framer-text-color: var(--p-gold) !important; }
+/* surface: hairline gold frames on media */
+:root[data-rx="rider-noche"] .lv-card video, :root[data-rx="rider-noche"] .lv-photo img,
+:root[data-rx="rider-noche"] .lv-card-ep img, :root[data-rx="rider-noche"] .lv-stills, :root[data-rx="rider-noche"] .lv-side-video,
+:root[data-rx="rider-noche"] .lv-ep-cover img, :root[data-rx="rider-noche"] .lv-wide img {
+  outline: 1px solid color-mix(in srgb, var(--p-gold) calc(var(--p-frame-alpha) * 100%), transparent); outline-offset: var(--p-frame-offset); }
+:root[data-rx="rider-noche"] .lv-photo-ov { background: color-mix(in srgb, var(--p-bg) 72%, transparent); color: var(--p-gold); font-weight: 800; font-stretch: 125%; }
+/* density */
+:root[data-rx="rider-noche"] .lv-grid, :root[data-rx="rider-noche"] .lv-fgrid { column-gap: var(--p-gap); padding-top: var(--p-grid-top); }
+:root[data-rx="rider-noche"] ::selection { background: var(--p-gold); color: var(--p-bg); }
+/* texture: static paper/film grain over the petrol (knob --p-grain), soft-light so it lifts the flat dark */
+:root[data-rx="rider-noche"] { --p-grain: .16; }
+:root[data-rx="rider-noche"] body::after { content: ""; position: fixed; inset: 0; z-index: 9998; pointer-events: none; opacity: var(--p-grain); mix-blend-mode: soft-light;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1.4 -.2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+:root[data-rx="rider-noche"] .lv-head-link:hover { opacity: 1; color: var(--p-ink); }
+:root[data-rx="rider-noche"] .lv-role { color: var(--p-ink); font-family: var(--rx-font-body); font-stretch: 100%; font-weight: 400; }
+/* home: the blended header's tagline (phones) gets bg + cream, so the difference shows cream instead of vanishing */
+:root[data-rx="rider-noche"] .lv-home .framer-y9u4id-container { --rx-offwhite: #f3ffee; --token-71ea1fec-64fc-46bb-9418-474c1537f3ae: #f3ffee; --rx-black: #f3ffee; --token-be70a3c6-322f-41c4-bc72-5eeda9b2681a: #f3ffee; --token-c342c3f0-82bb-4c3d-97d1-eedf581870a0: #f3ffee; }

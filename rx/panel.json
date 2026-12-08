@@ -1,0 +1,221 @@
+{
+  "title": "Rider · Noche",
+  "slug": "rider-noche",
+  "presets": {
+    "tal cual": {},
+    "afiche (más ancho y pesado)": {
+      "--p-stretch": "125%",
+      "--p-head-weight": 900,
+      "--p-label-weight": 800,
+      "--rx-type-scale": 1.12
+    },
+    "negro y oro": {
+      "--p-bg": "#0a0a0a",
+      "--p-gold": "#c9a23a"
+    },
+    "petróleo claro": {
+      "--p-bg": "#0e2a2c",
+      "--p-ink": "#f3ecd8",
+      "--p-frame-alpha": 0.3
+    },
+    "sin filetes": {
+      "--p-frame-alpha": 0
+    },
+    "lento": {
+      "motion.wordReveal.y": 24,
+      "motion.wordReveal.headlineDuration": 2.2,
+      "motion.wordReveal.stagger": 0.08,
+      "motion.galleryReveal.y": 40,
+      "motion.galleryReveal.duration": 1.2
+    },
+    "sin textura": {
+      "--p-grain": 0
+    }
+  },
+  "knobs": [
+    {
+      "id": "--p-bg",
+      "label": "Fondo (petróleo)",
+      "group": "Color",
+      "type": "color",
+      "default": "#071b1d"
+    },
+    {
+      "id": "--p-gold",
+      "label": "Oro",
+      "group": "Color",
+      "type": "color",
+      "default": "#b8922c"
+    },
+    {
+      "id": "--p-ink",
+      "label": "Texto",
+      "group": "Color",
+      "type": "color",
+      "default": "#ece5d1"
+    },
+    {
+      "id": "--p-grain",
+      "label": "Textura del fondo",
+      "group": "Color",
+      "type": "number",
+      "default": 0.16,
+      "min": 0,
+      "max": 0.6,
+      "step": 0.01
+    },
+    {
+      "id": "--rx-type-scale",
+      "label": "Tamaño del texto",
+      "group": "Tipografía",
+      "type": "number",
+      "default": 1,
+      "min": 0.8,
+      "max": 1.4,
+      "step": 0.01
+    },
+    {
+      "id": "--p-stretch",
+      "label": "Ancho de letra",
+      "group": "Tipografía",
+      "type": "length",
+      "default": "120%",
+      "min": 62,
+      "max": 125,
+      "step": 1,
+      "unit": "%"
+    },
+    {
+      "id": "--p-wm-weight",
+      "label": "Peso del logo",
+      "group": "Tipografía",
+      "type": "number",
+      "default": 900,
+      "min": 300,
+      "max": 900,
+      "step": 50
+    },
+    {
+      "id": "--p-head-weight",
+      "label": "Peso del titular (Info)",
+      "group": "Tipografía",
+      "type": "number",
+      "default": 800,
+      "min": 300,
+      "max": 900,
+      "step": 50
+    },
+    {
+      "id": "--p-label-weight",
+      "label": "Peso de etiquetas",
+      "group": "Tipografía",
+      "type": "number",
+      "default": 700,
+      "min": 300,
+      "max": 900,
+      "step": 50
+    },
+    {
+      "id": "--rx-font-body",
+      "label": "Letra del texto",
+      "group": "Tipografía",
+      "type": "select",
+      "options": [
+        "\"Lora\", \"Erode\", serif",
+        "\"Erode\", serif",
+        "\"Instrument Sans\", sans-serif",
+        "\"Archivo\", sans-serif"
+      ],
+      "labels": [
+        "Lora (serif)",
+        "Erode (serif original)",
+        "Instrument Sans",
+        "Archivo"
+      ],
+      "default": "\"Lora\", \"Erode\", serif"
+    },
+    {
+      "id": "--p-gap",
+      "label": "Separación de la grilla",
+      "group": "Espacio",
+      "type": "length",
+      "default": "32px",
+      "min": 8,
+      "max": 96,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "id": "--p-grid-top",
+      "label": "Aire bajo el logo",
+      "group": "Espacio",
+      "type": "length",
+      "default": "205px",
+      "min": 120,
+      "max": 400,
+      "step": 5,
+      "unit": "px"
+    },
+    {
+      "id": "--p-frame-alpha",
+      "label": "Filete dorado (opacidad)",
+      "group": "Superficie",
+      "type": "number",
+      "default": 0.55,
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "id": "--p-frame-offset",
+      "label": "Filete dorado (separación)",
+      "group": "Superficie",
+      "type": "length",
+      "default": "6px",
+      "min": 0,
+      "max": 20,
+      "step": 1,
+      "unit": "px"
+    },
+    {
+      "id": "motion.wordReveal.y",
+      "label": "Recorrido de las palabras",
+      "group": "Movimiento",
+      "type": "number",
+      "default": 6,
+      "min": 0,
+      "max": 40,
+      "step": 1
+    },
+    {
+      "id": "motion.wordReveal.headlineDuration",
+      "label": "Duración del titular",
+      "group": "Movimiento",
+      "type": "number",
+      "default": 1,
+      "min": 0.2,
+      "max": 3,
+      "step": 0.05
+    },
+    {
+      "id": "motion.wordReveal.stagger",
+      "label": "Retraso entre palabras",
+      "group": "Movimiento",
+      "type": "number",
+      "default": 0.035,
+      "min": 0,
+      "max": 0.2,
+      "step": 0.005
+    },
+    {
+      "id": "motion.galleryReveal.y",
+      "label": "Entrada de fotos (recorrido)",
+      "group": "Movimiento",
+      "type": "number",
+      "default": 10,
+      "min": 0,
+      "max": 80,
+      "step": 1
+    }
+  ]
+}

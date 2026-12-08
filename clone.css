@@ -1,0 +1,24 @@
+/* Behaviors rebuilt from measured runtime values (see TEARDOWN.md). */
+
+/* Home film cards: category label 0.5 -> 0.8 on hover (measured ~250ms spring, slight overshoot) */
+a[href^="/videos/"] [data-framer-component-type="RichTextContainer"][style*="opacity:0.5"] {
+  transition: opacity var(--rx-hover-duration, .3s) cubic-bezier(.3, 1.15, .5, 1);
+}
+a[href^="/videos/"]:hover [data-framer-component-type="RichTextContainer"][style*="opacity:0.5"] {
+  opacity: var(--rx-hover-label-opacity, .8) !important;
+}
+
+/* Photo grid: 50% black overlay with title fades in on hover (measured ~200ms) */
+div:has(> a[href^="/fotos/"]) > div[style*="background-color:rgba(0, 0, 0, 0.5)"] {
+  transition: opacity var(--rx-overlay-duration, .2s) cubic-bezier(.25, .8, .4, 1);
+  pointer-events: none;
+}
+div:has(> a[href^="/fotos/"]):hover > div[style*="background-color:rgba(0, 0, 0, 0.5)"] {
+  opacity: 1 !important;
+}
+
+/* Photo detail pages: the site's "fix-gallery-image-style" code component (copied verbatim);
+   clone.js sets data-gallery-fix on the gallery grid like the original runtime does. */
+[data-gallery-fix="true"] [data-framer-background-image-wrapper="true"],
+[data-gallery-fix="true"] [data-framer-name="Image"] { position: relative !important; height: auto !important; width: 100% !important; }
+[data-gallery-fix="true"] [data-framer-background-image-wrapper="true"] img { width: 100% !important; height: auto !important; object-fit: contain !important; }

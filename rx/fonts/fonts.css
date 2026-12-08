@@ -1,0 +1,4 @@
+/* Open fonts for the directions (SIL OFL): Archivo (variable width 62–125, weight 100–900) and Lora. Latin subset, served locally. */
+@font-face { font-family: "Archivo"; src: url(/rx/fonts/archivo.woff2) format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-style: normal; font-display: swap; }
+@font-face { font-family: "Lora"; src: url(/rx/fonts/lora.woff2) format("woff2"); font-weight: 400 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Lora"; src: url(/rx/fonts/lora-italic.woff2) format("woff2"); font-weight: 400 700; font-style: italic; font-display: swap; }

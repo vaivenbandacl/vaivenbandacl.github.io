@@ -1,0 +1,14 @@
+/* remix defaults = the original's measured values. Directions override under :root[data-rx="<slug>"]. */
+:root{
+  --rx-paper: #f5f2f2;
+  --rx-black: #000;
+  --rx-offwhite: #f6f2f2;
+  --rx-white: #fff;
+  --rx-font-display: "Erode", "Erode Placeholder", serif;
+  --rx-font-body: "Instrument Sans", "Instrument Sans Placeholder", sans-serif;
+  --rx-type-scale: 1;
+  --rx-hover-label-opacity: .8;
+  --rx-hover-duration: .3s;
+  --rx-overlay-alpha: .5;
+  --rx-overlay-duration: .2s;
+}

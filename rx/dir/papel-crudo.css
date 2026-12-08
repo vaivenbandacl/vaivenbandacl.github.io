@@ -1,0 +1,36 @@
+/* direction: papel-crudo - Fanzine fotocopiado: todo sobre papel, tinta negra, grotesca condensada y las imágenes en blanco y negro hasta que las tocas. */
+:root[data-rx="papel-crudo"] {
+  --rx-paper: #ebe5d8;
+  --rx-black: #ebe5d8;
+  --rx-offwhite: #151311;
+  --rx-white: #151311;
+  --rx-font-display: "Archivo", "Inter", sans-serif;
+  --rx-font-body: "Archivo", "Inter", sans-serif;
+  --rx-type-scale: 1.08;
+  --rx-hover-label-opacity: 1;
+  --rx-hover-duration: 0.12s;
+  --rx-overlay-duration: 0.1s;
+}
+
+/* papel-crudo: dark pages become paper; on the home page the ink token goes back to black */
+:root[data-rx="papel-crudo"] .lv-home {
+  --rx-offwhite: #ebe5d8; --token-71ea1fec-64fc-46bb-9418-474c1537f3ae: #ebe5d8;
+  --rx-black: #151311; --token-be70a3c6-322f-41c4-bc72-5eeda9b2681a: #151311; --token-c342c3f0-82bb-4c3d-97d1-eedf581870a0: #151311;
+}
+:root[data-rx="papel-crudo"] body { font-stretch: 78%; }
+:root[data-rx="papel-crudo"] { --rx-wordmark-color: #d6d2c7; /* = paper - ink: the header blends with difference */ --rx-wordmark-weight: 800; --rx-wordmark-stretch: 62%; }
+:root[data-rx="papel-crudo"] [data-rx-headline] p { font-weight: 800 !important; letter-spacing: -0.01em; line-height: 0.95 !important; }
+:root[data-rx="papel-crudo"] .lv-card p { font-weight: 600; }
+/* fanzine treatment: B/W, a little contrast; colour returns on hover */
+:root[data-rx="papel-crudo"] .lv-card video, :root[data-rx="papel-crudo"] .lv-photo img, :root[data-rx="papel-crudo"] .lv-stills img,
+:root[data-rx="papel-crudo"] [data-framer-name="Image"] img { filter: grayscale(1) contrast(1.15); transition: filter .15s; }
+:root[data-rx="papel-crudo"] .lv-card a:hover video, :root[data-rx="papel-crudo"] .lv-photo:hover img, :root[data-rx="papel-crudo"] .lv-stills img:hover { filter: none; }
+:root[data-rx="papel-crudo"] .lv-photo-ov { background: rgba(235, 229, 216, .0); color: #151311; align-items: flex-end; justify-content: flex-start; padding: 10px; }
+:root[data-rx="papel-crudo"] .lv-photo-ov span { background: #ebe5d8; padding: 4px 6px; font-weight: 700; }
+/* compact density (x0.8) */
+:root[data-rx="papel-crudo"] .lv-grid, :root[data-rx="papel-crudo"] .lv-fgrid { column-gap: 20px; padding: 170px 24px 120px; }
+:root[data-rx="papel-crudo"] .lv-card, :root[data-rx="papel-crudo"] .lv-photo { margin-top: 0 !important; }
+:root[data-rx="papel-crudo"] .lv-card:nth-child(n+4), :root[data-rx="papel-crudo"] .lv-photo:nth-child(n+3) { margin-top: 40px !important; }
+:root[data-rx="papel-crudo"] .lv-stills { gap: 4px; margin-top: 32px; }
+:root[data-rx="papel-crudo"] video { background-color: #151311 !important; }
+:root[data-rx="papel-crudo"] ::selection { background: #151311; color: #ebe5d8; }

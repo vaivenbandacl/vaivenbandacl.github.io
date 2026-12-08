@@ -1,0 +1,37 @@
+/* direction: tungsteno - Luz de tungsteno: el negro cálido de los videoclips, ámbar en los detalles, más aire y movimiento de cine; se queda con la serif del original. */
+:root[data-rx="tungsteno"] {
+  --rx-paper: #120d0a;
+  --rx-black: #0d0907;
+  --rx-offwhite: #f2e5cd;
+  --rx-white: #e8dbc4;
+  --rx-type-scale: 1.05;
+  --rx-hover-label-opacity: 1;
+  --rx-hover-duration: 0.6s;
+  --rx-overlay-duration: 0.5s;
+}
+
+/* tungsteno: warm black everywhere, cream ink on the home page, amber for categories and hovers */
+:root[data-rx="tungsteno"] .lv-home {
+  --rx-offwhite: #120d0a; --token-71ea1fec-64fc-46bb-9418-474c1537f3ae: #120d0a;
+  --rx-black: #f2e5cd; --token-be70a3c6-322f-41c4-bc72-5eeda9b2681a: #f2e5cd; --token-c342c3f0-82bb-4c3d-97d1-eedf581870a0: #f2e5cd;
+}
+:root[data-rx="tungsteno"] .lv-card p + p, :root[data-rx="tungsteno"] .lv-card [style*="opacity:0.5"] p { color: #e2a04f !important; --framer-text-color: #e2a04f !important; }
+:root[data-rx="tungsteno"] [data-rx-headline] em span { color: #e2a04f; }
+:root[data-rx="tungsteno"] .lv-photo-ov { background: rgba(18, 13, 10, .6); color: #e2a04f; }
+/* airy density (x1.25) */
+:root[data-rx="tungsteno"] .lv-grid, :root[data-rx="tungsteno"] .lv-fgrid { column-gap: 48px; padding: 260px 48px 240px; }
+:root[data-rx="tungsteno"] .lv-card-2 { margin-top: 260px; } :root[data-rx="tungsteno"] .lv-card-3 { margin-top: 100px; }
+:root[data-rx="tungsteno"] .lv-card-4 { margin-top: 200px; } :root[data-rx="tungsteno"] .lv-card-5 { margin-top: 110px; }
+:root[data-rx="tungsteno"] .lv-card-6 { margin-top: 320px; }
+:root[data-rx="tungsteno"] .lv-photo:nth-child(n+2) { margin-top: 160px; }
+:root[data-rx="tungsteno"] .lv-stills { gap: 16px; margin-top: 80px; }
+:root[data-rx="tungsteno"] .lv-card video, :root[data-rx="tungsteno"] .lv-photo img { transition: filter .6s, transform .9s cubic-bezier(.16,1,.3,1); }
+:root[data-rx="tungsteno"] .lv-card a:hover video, :root[data-rx="tungsteno"] .lv-photo:hover img { filter: brightness(1.08) saturate(1.1); }
+/* film grain over everything */
+:root[data-rx="tungsteno"] body::after { content: ""; position: fixed; inset: -50%; z-index: 9999; pointer-events: none; opacity: .09;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation: rx-grain 1s steps(6) infinite; }
+@keyframes rx-grain { 0%{transform:translate(0,0)} 20%{transform:translate(-3%,2%)} 40%{transform:translate(2%,-3%)} 60%{transform:translate(-2%,-1%)} 80%{transform:translate(3%,3%)} 100%{transform:translate(0,0)} }
+@media (prefers-reduced-motion: reduce) { :root[data-rx="tungsteno"] body::after { animation: none; } }
+:root[data-rx="tungsteno"] ::selection { background: #e2a04f; color: #120d0a; }
+:root[data-rx="tungsteno"] { --rx-wordmark-color: #fff2d7; }
